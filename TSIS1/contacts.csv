@@ -1,0 +1,9 @@
+name,phone,phone_type,email,birthday,group
+Alice Johnson,+1-555-0101,mobile,alice@gmail.com,1995-03-14,Friend
+Bob Smith,+1-555-0202,work,bob.smith@company.com,1988-07-22,Work
+Carol White,+1-555-0303,home,carol@gmail.com,1992-11-05,Family
+David Brown,+1-555-0404,mobile,david@outlook.com,,Friend
+Eve Davis,+1-555-0505,work,eve.davis@corp.com,1990-01-30,Work
+Frank Wilson,+1-555-0606,home,,1985-06-18,Family
+Grace Lee,+1-555-0707,mobile,grace@gmail.com,1998-09-09,Friend
+Henry Taylor,+1-555-0808,work,henry@company.com,,Work
